@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="travel-plan-maker: 여행 중에 휴대폰으로 바로 쓰는 여행 계획" width="100%">
-</p>
-
 <h1 align="center">✈️ travel-plan-maker</h1>
 
 <p align="center">
