@@ -9,12 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-1f7a8c" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/언어-한국어-12355b" alt="언어: 한국어">
-  <img src="https://img.shields.io/badge/출력-Notion_·_Markdown-ef476f" alt="출력: Notion, Markdown">
-</p>
-
-<p align="center">
   <a href="#빠른-시작">빠른 시작</a> ·
   <a href="#특징">특징</a> ·
   <a href="#진행-단계">진행 단계</a> ·
